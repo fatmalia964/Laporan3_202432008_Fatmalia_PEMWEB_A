@@ -1,0 +1,110 @@
+/* Fatmalia - 202432008 */
+
+.hero {
+    background-color: #1e3a6a; 
+    color: var(--white);
+    padding: 2.2rem;
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center; 
+    gap: 2rem; 
+}
+
+.avatar-circle {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 2px solid #00b4d8; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #00b4d8;
+    flex-shrink: 0; 
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.1rem;
+}
+
+.hero-content p.meta {
+    font-size: 0.8rem;
+    color: #00b4d8; 
+    margin-bottom: 0.8rem;
+    font-weight: 500;
+}
+
+.hero-content p.bio {
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+    text-align: justify; 
+}
+
+.card h2 {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #94a3b8;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.badge {
+    padding: 0.4rem 1.1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.bg-html-css { background-color: #e6f7f4; color: #00a896; }
+.bg-js { background-color: #eef2f7; color: #475569; }
+.bg-office { background-color: #fef7e7; color: #b45309; }
+.bg-canva { background-color: #f1f5f9; color: #64748b; }
+.bg-other { background-color: #f1f5f9; color: #64748b; }
+
+.harapan-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.harapan-list li {
+    position: relative;
+    padding-left: 1.5rem; 
+    margin-bottom: 1.2rem;
+}
+
+.harapan-list li::before {
+    content: "•";
+    color: #00a896; 
+    font-size: 1.6rem;
+    position: absolute;
+    left: 0;
+    top: -5px;
+    line-height: 1;
+}
+
+.harapan-list li p {
+    font-size: 0.85rem;
+    color: #475569;
+    line-height: 1.6;
+    text-align: justify; 
+    margin: 0;
+}
+

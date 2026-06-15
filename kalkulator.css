@@ -1,0 +1,98 @@
+/* Fatmalia - 202432008 */
+
+.bobot-container {
+    display: flex;
+    justify-content: space-around;
+    background-color: #f8fafc;
+    padding: 1rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.bobot-item h5 {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #64748b;
+    margin-bottom: 0.2rem;
+}
+
+.bobot-item span {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--accent-color);
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #475569;
+    margin-bottom: 0.4rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    background-color: #f8fafc;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    background-color: var(--white);
+}
+
+.btn-block {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: var(--accent-color);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-block:hover {
+    opacity: 0.9;
+}
+
+.alert {
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.alert-danger {
+    background-color: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+}
+
+.result-box {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.grade-A { background-color: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; }
+.grade-B { background-color: #f0f9ff; color: #0369a1; border: 1px solid #bae6fd; }
+.grade-C { background-color: #fefce8; color: #a16207; border: 1px solid #fef08a; }
+.grade-D { background-color: #f8fafc; color: #475569; border: 1px solid #e2e8f0; }
+.grade-E { background-color: #fdf2f8; color: #b71c1c; border: 1px solid #fbcfe8; }
+
+.hidden {
+    display: none;
+}
